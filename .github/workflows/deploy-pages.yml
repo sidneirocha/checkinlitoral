@@ -49,6 +49,7 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git checkout --orphan gh-pages-deploy
           git rm -rf .
+          git clean -fdx
           cp -R "$deploy_dir"/. .
           touch .nojekyll
           git add .
