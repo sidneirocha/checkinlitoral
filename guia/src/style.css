@@ -264,7 +264,7 @@ button,a{transition:background-color var(--motion-fast) ease,color var(--motion-
   .page-aline>.outline{grid-column:1;grid-row:6}
   .page-aline>.section-heading{grid-column:2;grid-row:2}
   .page-aline>.contact-list{grid-column:2;grid-row:3}
-  .page-aline>.host-note{grid-column:2;grid-row:4;margin-top:0}
+  .page-aline>.host-note{grid-column:2;grid-row:3;align-self:start;margin-top:160px}
   .page-aline>.fine-print{grid-column:1/-1;grid-row:8}
   .page-aline .profile{max-width:none}
   .page-aline .contact-list{align-content:start}
