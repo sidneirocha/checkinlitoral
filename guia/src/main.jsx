@@ -30,7 +30,7 @@ const GUIDE=[
  ['Saída','bag','Confira seus pertences','Antes de ir embora, verifique seus objetos pessoais.']
 ];
 const CHECKS=['Confirmar o horário de saída','Conferir objetos pessoais','Recolher o lixo','Fechar janelas e portas','Apagar as luzes','Conferir equipamentos','Comunicar problemas ou danos, se houver','Confirmar a entrega das chaves'];
-const CONTACTS=[['WhatsApp','(13) 98821-9161','5513988219161'],['WhatsApp','(13) 99194-3950','5513991943950'],['WhatsApp','(13) 99194-3917','5513991943917'],['WhatsApp','(13) 98125-7487','5513981257487']];
+const CONTACTS=[['WhatsApp','(13) 98821-9161','5513988219161']];
 const PROPERTIES=[
   {image:'imovel-1-hd.png',title:'Check in Litoral',meta:'Espaço inteiro · Santos',rating:'4,7 ★ · 33 avaliações',href:'https://www.airbnb.com.br/rooms/14834054'},
   {image:'imovel-2-hd.png',title:'Check in Litoral',meta:'Espaço inteiro · Santos',rating:'4,66 ★ · 36 avaliações',href:'https://www.airbnb.com.br/rooms/14043076'},
