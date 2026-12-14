@@ -278,6 +278,7 @@ button,a{transition:background-color var(--motion-fast) ease,color var(--motion-
 /* Improve surface contrast without changing the visual identity. */
 .page{background:#f5f7f8}
 .profile,.local-card,.place,.contact-card,.wifi-panel,.checklist,.guide-list{background:#fff;border-color:#d7dde1;box-shadow:0 5px 18px #34495e0b}
+.page-aline .contact-list{grid-template-columns:1fr}
 .guidance{background:#fff}
 .local-card:hover,.place:hover{box-shadow:0 8px 22px #34495e18}
 .page-inicio{background:#f5f7f8}
