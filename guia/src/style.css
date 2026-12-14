@@ -263,8 +263,8 @@ button,a{transition:background-color var(--motion-fast) ease,color var(--motion-
   .page-aline>.primary{grid-column:1;grid-row:5}
   .page-aline>.outline{grid-column:1;grid-row:6}
   .page-aline>.section-heading{grid-column:2;grid-row:2}
-  .page-aline>.contact-list{grid-column:2;grid-row:3 / span 4}
-  .page-aline>.host-note{grid-column:2;grid-row:7}
+  .page-aline>.contact-list{grid-column:2;grid-row:3}
+  .page-aline>.host-note{grid-column:2;grid-row:4;margin-top:0}
   .page-aline>.fine-print{grid-column:1/-1;grid-row:8}
   .page-aline .profile{max-width:none}
   .page-aline .contact-list{align-content:start}
@@ -272,7 +272,6 @@ button,a{transition:background-color var(--motion-fast) ease,color var(--motion-
   .page-aline .contact-card>.outline{grid-column:1/-1;width:100%;min-width:0}
   .page-aline>.section-heading{align-self:start;margin-top:8px}
   .page-aline>.contact-list{align-self:start;margin-top:-180px}
-  .page-aline>.host-note{align-self:start;margin-top:-280px}
 }
 
 /* Improve surface contrast without changing the visual identity. */
