@@ -87,7 +87,7 @@ export default function Footer() {
             <ul className="space-y-3 text-sm font-light">
               <li className="flex items-center gap-2.5">
                 <Phone className="w-4 h-4 text-primary shrink-0" />
-                <a href="https://wa.me/5513988219161" target="_blank" rel="noopener noreferrer" className="hover:text-primary transition-colors font-semibold text-white">
+                <a href="https://wa.me/5513988219161" target="_blank" rel="noopener noreferrer" className="hover:text-primary transition-colors font-semibold text-white" data-analytics="footer_whatsapp">
                   (13) 98821-9161
                 </a>
               </li>
