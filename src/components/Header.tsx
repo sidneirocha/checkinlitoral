@@ -54,7 +54,7 @@ export default function Header() {
           {/* Social / Direct Action WhatsApp CTA */}
           <div className="hidden lg:flex items-center gap-4">
             <a
-              href="https://wa.me/5513988219161?text=Ol%C3%A1!%20Visitei%20o%20site%2520da%20Checkin%20Litoral%20e%20gostaria%2520de%20tirar%20algumas%20d%C3%BAvidas%20sobre%2520as%20loca%C3%A7%C3%B5es."
+              href="https://wa.me/5513988219161?text=Ol%C3%A1!%20Visitei%20o%20site%20da%20Checkin%20Litoral%20e%20gostaria%20de%20tirar%20algumas%20d%C3%BAvidas%20sobre%20as%20loca%C3%A7%C3%B5es."
               target="_blank"
               rel="noopener noreferrer"
               className="flex items-center gap-2 bg-primary hover:bg-primary-hover text-white px-5 py-2.5 rounded-full font-semibold text-sm transition-all shadow-md shadow-primary/20 hover:shadow-primary/30"
