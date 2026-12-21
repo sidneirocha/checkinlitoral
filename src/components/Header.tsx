@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from "react";
-import { MessageSquare, Menu, X, Landmark, Smartphone, Star } from "lucide-react";
+import { MessageSquare, Phone, Menu, X, Landmark, Smartphone, Star } from "lucide-react";
 import { BrandLogo } from "./BrandLogo";
 
 export default function Header() {
@@ -52,7 +52,18 @@ export default function Header() {
           </nav>
 
           {/* Social / Direct Action WhatsApp CTA */}
-          <div className="hidden lg:flex items-center gap-4">
+          <div className="hidden lg:flex items-center gap-3">
+            <a
+              href="tel:+5513988219161"
+              aria-label="Ligar agora para (13) 98821-9161"
+              className="flex items-center gap-2 bg-white hover:bg-orange-50 text-primary px-4 py-2.5 rounded-full font-bold text-sm transition-all border-2 border-primary shadow-md shadow-primary/10"
+            >
+              <Phone className="w-4 h-4" />
+              <span className="flex flex-col leading-tight text-left">
+                <span className="text-[10px] uppercase tracking-wider">Ligue agora</span>
+                <span>(13) 98821-9161</span>
+              </span>
+            </a>
             <a
               href="https://wa.me/5513988219161?text=Ol%C3%A1!%20Visitei%20o%20site%20da%20Checkin%20Litoral%20e%20gostaria%20de%20tirar%20algumas%20d%C3%BAvidas%20sobre%20as%20loca%C3%A7%C3%B5es."
               target="_blank"
@@ -90,6 +101,14 @@ export default function Header() {
               </a>
             ))}
             <div className="pt-4 border-t border-gray-150 flex flex-col gap-3 px-3">
+              <a
+                href="tel:+5513988219161"
+                aria-label="Ligar agora para (13) 98821-9161"
+                className="flex items-center justify-center gap-2 border-2 border-primary text-primary hover:bg-orange-50 py-3 rounded-xl font-bold text-base transition-colors"
+              >
+                <Phone className="w-5 h-5" />
+                Ligar agora: (13) 98821-9161
+              </a>
               <a
                 href="https://wa.me/5513988219161?text=Ol%C3%A1!%20Visitei%20o%20site%20da%20Checkin%20Litoral%20e%20gostaria%20de%20tirar%20algumas%20d%C3%BAvidas%20sobre%20as%20loca%C3%A7%C3%B5es."
                 target="_blank"
